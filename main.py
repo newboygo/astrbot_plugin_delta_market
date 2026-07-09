@@ -103,14 +103,14 @@ class DeltaMarketPlugin(Star):
                 return DataDiProvider(base_url=base_url, token=token, timeout=timeout)
             except ProviderError:
                 logger.warning("数据帝未配置 api_base_url/token，自动降级 dfapi 图鉴源")
-                return DFApiProvider(base_url=_DAPI_DEFAULT, timeout=timeout)
-        return DFApiProvider(base_url=base_url or _DAPI_DEFAULT, token=token, timeout=timeout)
+                return DFApiProvider(base_url=_DFAPI_DEFAULT, timeout=timeout)
+        return DFApiProvider(base_url=base_url or _DFAPI_DEFAULT, token=token, timeout=timeout)
 
     async def initialize(self):
         cfg = self.config
         provider = self._build_provider(
             ptype=cfg.get("provider", "dfapi"),
-            base_url=cfg.get("api_base_url", _DAPI_DEFAULT),
+            base_url=cfg.get("api_base_url", _DFAPI_DEFAULT),
             token=cfg.get("api_token", ""),
             timeout=float(cfg.get("request_timeout", 10.0)),
         )
