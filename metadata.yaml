@@ -1,0 +1,6 @@
+name: astrbot_plugin_delta_market
+display_name: 三角洲行情与凑战备助手
+desc: 实时查询三角洲行动商品价格，并按装备槽位智能规划最省钱的凑战备方案。
+version: v0.1.0
+author: windfall
+repo: https://github.com/newboygo/astrbot_plugin_delta_market

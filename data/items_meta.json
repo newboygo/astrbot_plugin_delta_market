@@ -1,0 +1,21 @@
+{
+  "_comment": "三角洲行动物品静态元数据。combat_power 为该装备的战备值估值（游戏内装备价值），price 由 provider 实时拉取。这里只维护凑战备需要的关键装备示例，可自行扩展；名称需与交易行/数据源返回的物品名一致以便匹配。",
+  "currency": "万（三角洲币）",
+  "items": [
+    { "id": "p_akm",    "name": "AKM突击步枪",      "slot": "primary",   "combat_power": 48000, "rarity": 4 },
+    { "id": "p_m4a1",   "name": "M4A1突击步枪",     "slot": "primary",   "combat_power": 45000, "rarity": 4 },
+    { "id": "p_g3",     "name": "G3战斗步枪",       "slot": "primary",   "combat_power": 52000, "rarity": 5 },
+    { "id": "p_sr3m",   "name": "SR-3M紧凑突击步枪","slot": "primary",   "combat_power": 50000, "rarity": 5 },
+    { "id": "p_mp5",    "name": "MP5冲锋枪",        "slot": "primary",   "combat_power": 32000, "rarity": 3 },
+    { "id": "s_g18",    "name": "G18手枪",          "slot": "secondary", "combat_power": 9000,  "rarity": 2 },
+    { "id": "h_das",    "name": "DAS防弹头盔",      "slot": "helmet",    "combat_power": 38000, "rarity": 4 },
+    { "id": "h_gt1",    "name": "GT1战术头盔",      "slot": "helmet",    "combat_power": 42000, "rarity": 5 },
+    { "id": "h_dich",   "name": "DICH训练头盔",     "slot": "helmet",    "combat_power": 8000,  "rarity": 1 },
+    { "id": "a_assaulter","name": "突击者战术背心", "slot": "armor",     "combat_power": 46000, "rarity": 4 },
+    { "id": "r_dsa",    "name": "DSA战术胸挂",      "slot": "rig",       "combat_power": 28000, "rarity": 3 },
+    { "id": "r_hd3",    "name": "HD3战术胸挂",      "slot": "rig",       "combat_power": 36000, "rarity": 4 },
+    { "id": "t_stethoscope","name": "听诊器",       "slot": "tactical",  "combat_power": 15000, "rarity": 3 },
+    { "id": "t_thermometer","name": "耳温枪",       "slot": "tactical",  "combat_power": 18000, "rarity": 3 },
+    { "id": "t_can",    "name": "军用罐头",         "slot": "tactical",  "combat_power": 3000,  "rarity": 1 }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "provider": {
+    "description": "数据源：dfapi=免费物品图鉴(df-api.vercel.app)；datadi=交易行实时价格(三角洲数据帝，需 api_token，未配置自动降级 dfapi)",
+    "type": "string",
+    "default": "dfapi",
+    "options": ["dfapi", "datadi"]
+  },
+  "api_base_url": {
+    "description": "数据源 API 根地址。dfapi 默认 https://df-api.vercel.app；datadi 填数据帝文档给出的地址",
+    "type": "string",
+    "default": "https://df-api.vercel.app"
+  },
+  "api_token": {
+    "description": "数据源鉴权 Token。datadi 必填（申请见 README）；dfapi 留空",
+    "type": "string",
+    "default": ""
+  },
+  "cache_ttl": {
+    "description": "价格缓存有效期（秒），0 表示不缓存",
+    "type": "int",
+    "default": 600
+  },
+  "request_timeout": {
+    "description": "单次请求超时（秒）",
+    "type": "float",
+    "default": 10.0
+  },
+  "max_search_results": {
+    "description": "/df 搜索 返回的最大条数",
+    "type": "int",
+    "default": 10
+  },
+  "planner_topk": {
+    "description": "凑战备方案返回的备选数量（Top-K）",
+    "type": "int",
+    "default": 3
+  },
+  "admin_qq": {
+    "description": "管理员 QQ（仅此人可执行 /df 刷新）。留空 = 不鉴权，所有人可用",
+    "type": "string",
+    "default": ""
+  }
+}

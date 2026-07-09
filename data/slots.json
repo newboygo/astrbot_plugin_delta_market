@@ -1,0 +1,13 @@
+{
+  "_comment": "三角洲行动装备槽位定义。凑战备算法按槽位分类，每槽最多选一件装备，累加战备值逼近目标。weight 用于多目标权衡(预留)。可按游戏版本自行增删。",
+  "slots": [
+    { "key": "primary",   "name": "主武器",   "required": true,  "weight": 1.0 },
+    { "key": "secondary", "name": "副武器",   "required": false, "weight": 1.0 },
+    { "key": "helmet",    "name": "头盔",     "required": true,  "weight": 1.0 },
+    { "key": "armor",     "name": "防弹衣",   "required": true,  "weight": 1.0 },
+    { "key": "rig",       "name": "胸挂",     "required": false, "weight": 1.0 },
+    { "key": "backpack",  "name": "背包",     "required": false, "weight": 1.0 },
+    { "key": "headset",   "name": "耳机",     "required": false, "weight": 1.0 },
+    { "key": "tactical",  "name": "战术装备", "required": false, "weight": 1.0 }
+  ]
+}
